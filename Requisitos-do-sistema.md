@@ -1,6 +1,14 @@
-
+[Home](Home)|[`Requisitos`](Requisitos-do-sistema)|[Visão de Caso de Uso](Visão-de-Casos-de-Uso)|[Visão de Implantação](Visão-de-Implantação)|[Visão Lógica](Visão-Lógica)
+|---|---|---|---|---|
 
 ## Requisitos Funcionais
+
+Código do Requisito|Descrição
+|---|---|
+[**RF001**]|Deve ser possível cadastrar um e-commerce.
+[**RF002**]|
+[**RF003**]|
+[**RF004**]|
 *  Deve ser possível cadastrar um ecommerce.
 *  Deve ser possível cadastrar os pedidos dos clientes.
 *  Deve ser possível consultar pedidos de determinado cliente, por ecommerce.

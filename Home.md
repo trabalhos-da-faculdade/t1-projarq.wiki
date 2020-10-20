@@ -1,4 +1,4 @@
-[Home](Home)|[Requisitos](Requisitos-do-sistema)|[Visão de Caso de Uso](Visão-de-Casos-de-Uso)|[Visão de Implantação](Visão-de-Implantação)|[Visão Lógica](Visão-Lógica)
+[`Home`](Home)|[Requisitos](Requisitos-do-sistema)|[Visão de Caso de Uso](Visão-de-Casos-de-Uso)|[Visão de Implantação](Visão-de-Implantação)|[Visão Lógica](Visão-Lógica)
 |---|---|---|---|---|
 
 ---
@@ -15,9 +15,8 @@ O objetivo deste documento é **capturar** e **comunicar** as decisões arquitet
 
 A escolha da Arquitetura Cliente-Servidor se deu pela vantagem e organização de ter recursos centralizados, que são representados pelos: 
 
-* `Servidor` como o centro da rede, ele gerência recursos comuns a todos os clientes mantendo o sistema sem redundâncias ou contradições. Além disso esse é considerado um sistema arquitetural seguro, já que as entradas e requisições ao servidor são limitadas, assim é possível adicionar ou remover clientes sem interferência no desempenho. Assim melhorando a performance para atender melhor os requisitos não funcionais referente a desempenho.
+* `Servidor` como o centro da rede, ele **gerência recursos comuns a todos os clientes** mantendo o sistema sem redundâncias ou contradições. Além disso esse é considerado um sistema arquitetural seguro, já que as entradas e requisições ao servidor são limitadas, assim é possível adicionar ou remover clientes sem interferência no desempenho. Assim melhorando a performance para atender melhor os requisitos não funcionais referente a desempenho.
 
-* `Cliente`
-
+* `Cliente` vai **enviar os dados ao Servidor**, onde eles vão ser recebidos e armazenados dentro do Servidor, onde os dados vão ser lidos e tratados dependendo do pedido requerido pelo usuário.
 
 ---
