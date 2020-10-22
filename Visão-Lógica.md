@@ -11,15 +11,10 @@ Ele é responsável por mandar pedidos aos servidores, e assim esperar receber a
 * O Segundo representando o servidor e suas classes:
 O servidor espera por pedidos do cliente, com a intenção de atende-los e respondendo com os dados solicitados. É a estruturação do sistema.
 
-### Interfaces do Sistema
-
-<img src="images/deploy.png" width="200">
-
----
 
 ### Sistema de Classes
 
-<img src="images/degram.png" width="200">
+<img src="images/DiagramaClasses.png">
 
 # Gerenciador de E-commerce Cliente-Servidor
 
