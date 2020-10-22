@@ -5,8 +5,11 @@
 
 Usando da arquitetura escolhida o **Sistema de Classes** e **Interfaces** foi dividido em dois:
 
-* O Primeiro sendo representante do cliente.
-* O Segundo representando o servidor e suas classes.
+* O Primeiro sendo representante do cliente:
+Ele é responsável por mandar pedidos aos servidores, e assim esperar receber alguma resposta, utilizando recursos de rede.
+
+* O Segundo representando o servidor e suas classes:
+O servidor espera por pedidos do cliente, com a intenção de atende-los e respondendo com os dados solicitados. É a estruturação do sistema.
 
 ### Interfaces do Sistema
 
@@ -28,7 +31,7 @@ Usando da arquitetura escolhida o **Sistema de Classes** e **Interfaces** foi di
 ecommerce/
     | ⮕ src/
     |     | ⮕ main/
-    |            | ⮕ java/
+    |            | ⮕ java/s
     |                   | ⮕ projarq/
     |                           | ⮕ cliente/
     |                           |       | ⮕ Client.java
