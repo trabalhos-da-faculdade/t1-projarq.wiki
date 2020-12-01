@@ -15,3 +15,11 @@ Dentro da classe Produto(já existente no projeto antes de adicionarmos os padr�
 Este padrão de projeto foi utilizado para notificar a lista de ecommerces, que algum ecommerce teve seus pedidos atualizados no banco de dados. Então sempre que o usuário faz um pedido em algum ecommerce, ao ecommerce adicionar em seu banco de dados este pedido, o sistema é notificado e adiciona o novo pedido na sua lista. Para isso criamos duas classes:
 1. EcommerceObservable, que possui apenas o atributo "ArrayList\<ListaEcommerceObserver\> observers", o construtor, os métodos de adicionar e remover um observer na lista de observers e um método notifiyObservers() que itera pela lista de obervers acionando o update() de cada um. Esta nova classe é herdada pela classe Ecommerce, onde chamamos o método notifyObservers() em addPedidosToDatabase().
 2. ListaEcommerceObserver é a nossa lista que armazena todos os ecommerces cadastrados pelo usuário, ela é adicionada como observer em todos os Ecommerces e atualizada pelo método update() quando o notifyObservers() é chamado no addPedidosToDatabase().
+
+## Singleton
+O objetivo da implementação deste padrão foi garantir que apenas um objeto da classe Cliente fosse instanciado. Para isso, a classe Cliente teve as seguintes mudanças:
+
+* O metodo construtor da classe foi mudado de publico para private, e foi retirado seus parametros, assim, em vez das informações do cliente forem passadas já chamando o construtor da classe, elas serão inseridas chamando os metodos setters da classse;
+* Um novo metodo public chamado getInstance que retorna um objetivo tipo cliente, que serve para garantir que o objeto Cliente quando chamado, seja instancia apenas uma vez. Dessa forma, o metodo cofere se um objeto Cliente já foi criado, se for o caso, ele retorna esse objeto que foi criado, se não, ele cria um novo objeto e o retorna.
+
+Dessa forma, para criar um objeto do tipo Cliente, em vez de chamar o construtor, se deve chamar o getInstance, que garantirá que ele seja instanciado apenas uma vez.
